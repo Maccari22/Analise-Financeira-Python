@@ -1,0 +1,26 @@
+﻿id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI001,credito,3500.00,Salário janeiro,salario
+2,2026-01-12,CLI002,debito,180.50,Supermercado,compra
+3,2026-01-15,CLI003,credito,900.00,Reembolso,transferencia
+4,2026-01-18,CLI001,debito,240.00,Internet,conta
+5,2026-01-28,CLI004,debito,89.90,Assinatura,assinatura
+6,2026-02-03,CLI002,credito,2850.00,Pagamento,salario
+7,2026-02-08,CLI003,credito,15000.00,Transferência elevada,transferencia
+8,2026-02-14,CLI001,debito,325.50,Compras,compra
+9,2026-02-18,CLI002,debito,320.00,Conta de luz,conta
+10,2026-02-24,CLI004,credito,1250.00,Venda,venda
+11,2026-03-01,CLI001,credito,3500.00,Salário março,salario
+12,2026-03-05,CLI003,debito,99.90,Streaming,assinatura
+13,2026-03-10,CLI004,credito,12000.01,Transferência elevada,transferencia
+14,2026-03-14,CLI002,debito,450.00,Farmácia,compra
+15,2026-03-21,CLI001,debito,650.00,Aluguel,moradia
+16,2026-04-02,CLI003,credito,1420.00,Freelance,servico
+17,2026-04-07,CLI004,debito,65.00,Transporte,transporte
+18,2026-04-12,CLI002,credito,2700.00,Salário abril,salario
+19,2026-04-18,CLI001,debito,129.99,Compras online,compra
+20,2026-04-25,CLI003,debito,310.00,Mercado,compra
+,2026-01-05,CLI001,credito,150.00,ID ausente,outros
+22,2026-02-03,,debito,200.00,Cliente ausente,transferencia
+23,2026-02-30,CLI003,debito,50.00,Data impossível,compra
+24,2026-03-15,CLI001,saque,89.00,Tipo inválido,outros
+25,2026-04-20,CLI004,debito,abc,Valor inválido,compra
